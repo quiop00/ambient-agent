@@ -1,8 +1,5 @@
-# Agents From Scratch 
-
-The repo is a guide to building agents from scratch. It builds up to an ["ambient"](https://blog.langchain.dev/introducing-ambient-agents/) agent that can manage your email with connection to the Gmail API. It's grouped into 4 sections, each with a notebook and accompanying code in the `src/email_assistant` directory. These section build from the basics of agents, to agent evaluation, to human-in-the-loop, and finally to memory. These all come together in an agent that you can deploy, and the principles can be applied to other agents across a wide range of tasks. 
-
-![overview](notebooks/img/overview.png)
+*** Evidence ***
+<img src="evidence.png" alt="deep agent" width="600"/>
 
 ## Environment Setup 
 
@@ -69,6 +66,3 @@ $ python3 -m pip install --upgrade pip
 # Install the package in editable mode
 $ pip install -e .
 ```
-
-*** Evidence
-<img src="evidence.png" alt="deep agent" width="600"/>
